@@ -1,0 +1,62 @@
+[
+  {
+    "question": "В каком году было основано укрепление Верное?",
+    "relevant_source": "doc1_almaty.txt",
+    "answer_keywords": ["1854", "Верное"]
+  },
+  {
+    "question": "На какой высоте расположен каток Медеу?",
+    "relevant_source": "doc1_almaty.txt",
+    "answer_keywords": ["Медеу", "1700"]
+  },
+  {
+    "question": "Какой сорт яблок знаменит в окрестностях Алматы?",
+    "relevant_source": "doc1_almaty.txt",
+    "answer_keywords": ["Апорт"]
+  },
+  {
+    "question": "Когда был запущен первый искусственный спутник Земли?",
+    "relevant_source": "doc2_baikonur.txt",
+    "answer_keywords": ["Спутник-1", "1957"]
+  },
+  {
+    "question": "Кто совершил первый полёт человека в космос с Байконура?",
+    "relevant_source": "doc2_baikonur.txt",
+    "answer_keywords": ["Гагарин", "Восток-1"]
+  },
+  {
+    "question": "Кто арендует космодром Байконур у Казахстана?",
+    "relevant_source": "doc2_baikonur.txt",
+    "answer_keywords": ["Росси", "аренд"]
+  },
+  {
+    "question": "Балқаш көліне құятын ең үлкен өзен қандай?",
+    "relevant_source": "doc3_balkhash.txt",
+    "answer_keywords": ["Іле"]
+  },
+  {
+    "question": "Балқаш көлінің суы неліктен ерекше?",
+    "relevant_source": "doc3_balkhash.txt",
+    "answer_keywords": ["тұщы", "ащы"]
+  },
+  {
+    "question": "Балқаш қаласы қандай зауытпен танымал?",
+    "relevant_source": "doc3_balkhash.txt",
+    "answer_keywords": ["мыс қорыту"]
+  },
+  {
+    "question": "Абай қай жылы дүниеге келген?",
+    "relevant_source": "doc4_abai.txt",
+    "answer_keywords": ["1845"]
+  },
+  {
+    "question": "Абайдың философиялық шығармасының атауы қандай?",
+    "relevant_source": "doc4_abai.txt",
+    "answer_keywords": ["Қара сөздер", "Гаклия"]
+  },
+  {
+    "question": "Абай қандай орыс ақындарының шығармаларын аударған?",
+    "relevant_source": "doc4_abai.txt",
+    "answer_keywords": ["Пушкин", "Лермонтов"]
+  }
+]
